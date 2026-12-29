@@ -47,7 +47,7 @@ Live at `0x9c984c55a585f5360fcaab5fde6d8bfcab02aa91` (chain 5042), source verifi
 
 ## Network Switching
 
-Set `VITE_NETWORK=ARC-MAINNET` in `.env` and update `src/networkConfig.ts` `NETWORKS['ARC-MAINNET'].contractAddress` with the mainnet deployment address. No other code changes needed.
+Set `VITE_NETWORK=ARC-MAINNET` (in `.env`, or in front of `bun run dev` or `bun run build`) to use Arc mainnet; the default is Arc Testnet. `src/networkConfig.ts` already holds both contract addresses.
 
 ## To Run
 
